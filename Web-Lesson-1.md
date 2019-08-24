@@ -3,4 +3,4 @@ fundamentals needed to use GitHub.
 
 Here is a screenshot showing the files that I've created and cloned on my local machine.
 
-![](https://prnt.sc/ox1gnf)
+![](https://github.com/BlakeB3/CS490/blob/master/CS%20490%20Web%20Lesson%201/Documentation/doc.png)
